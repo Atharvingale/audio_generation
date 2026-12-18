@@ -1,0 +1,8 @@
+{
+  "name": "Nocturne — Cinematic Thriller Narration Studio",
+  "description": "Cinematic psychological thriller voice-over studio and interactive audio narration player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
